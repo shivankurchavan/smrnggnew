@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Phone, Mail, MapPin, Clock, Send, Map } from 'lucide-react';
+import { Phone, Mail, MapPin, Clock, Send} from 'lucide-react';
 
 const Contact = () => {
   const [formData, setFormData] = useState({
@@ -47,8 +47,8 @@ const Contact = () => {
                 </div>
                 <div>
                   <h4 className="font-semibold text-gray-900">Phone</h4>
-                  <p className="text-gray-600">+1 (555) 123-4567</p>
-                  <p className="text-gray-600">+1 (555) 765-4321</p>
+                  <p className="text-gray-600">+91 90046 73395</p>
+                  <p className="text-gray-600">+91 84510 63015</p>
                 </div>
               </div>
 
@@ -58,8 +58,8 @@ const Contact = () => {
                 </div>
                 <div>
                   <h4 className="font-semibold text-gray-900">Email</h4>
-                  <p className="text-gray-600">info@smengghydraulicsworks.com</p>
-                  <p className="text-gray-600">support@smengghydraulicsworks.com</p>
+                  <p className="text-gray-600">smhydraulics1971@gmail.com</p>
+                  <p className="text-gray-600">smhydraulics_1@rediffmail.com</p>
                 </div>
               </div>
 
@@ -70,9 +70,9 @@ const Contact = () => {
                 <div>
                   <h4 className="font-semibold text-gray-900">Address</h4>
                   <p className="text-gray-600">
-                    1234 Industrial Boulevard<br />
-                    Engineering District<br />
-                    City, State 12345
+                    Plot No-PAP-135, Opp. Water Tank,<br />
+                    MIDC Taloja, Dist Raigad<br />
+                    Maharashtra, 410208
                   </p>
                 </div>
               </div>
@@ -95,8 +95,8 @@ const Contact = () => {
             <div className="mt-8 p-6 bg-orange-50 rounded-lg border border-orange-200">
               <h4 className="font-bold text-orange-900 mb-2">24/7 Emergency Support</h4>
               <p className="text-orange-800">
-                For urgent hydraulic system failures, call our emergency hotline: 
-                <span className="font-semibold"> +1 (555) 911-HELP</span>
+                For urgent hydraulic system failures, call our emergency hotline: <br/>
+                <span className="font-semibold"> +91 90046 73395</span>
               </p>
             </div>
 

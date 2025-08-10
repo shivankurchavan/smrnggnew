@@ -24,15 +24,17 @@ const Footer = () => {
             <div className="space-y-2">
               <div className="flex items-center">
                 <Phone className="h-4 w-4 text-blue-400 mr-2" />
-                <span className="text-gray-400">+1 (555) 123-4567</span>
+                <span className="text-gray-400">+91 90046 73395</span>
               </div>
               <div className="flex items-center">
                 <Mail className="h-4 w-4 text-blue-400 mr-2" />
-                <span className="text-gray-400">info@smengghydraulicsworks.com</span>
+                <span className="text-gray-400">smhydraulics1971@gmail.com</span>
               </div>
               <div className="flex items-center">
                 <MapPin className="h-4 w-4 text-blue-400 mr-2" />
-                <span className="text-gray-400">1234 Industrial Boulevard, City, State 12345</span>
+                <span className="text-gray-400"> Plot No-PAP-135, Opp. Water Tank,<br />
+                    MIDC Taloja, Dist Raigad<br />
+                    Maharashtra, 410208</span>
               </div>
             </div>
           </div>
